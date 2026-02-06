@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <!-- Floating Stickers -->
+        <div class="sticker sticker-1">💌</div>
+        <div class="sticker sticker-2">💘</div>
+        <div class="sticker sticker-3">✨</div>
+        <div class="sticker sticker-4">🍓</div>
+
+        <div class="clay-card">
+            <div class="gif-container">
+                <img id="leoGif" src="https://media.giphy.com/media/10t57cXgo7x5kI/giphy.gif" alt="Leo Waiting">
+            </div>
+            <div class="content">
+                <h1 class="title">Hey Cutie...</h1>
+                <p class="subtitle">I have a very important question.</p>
+                <div class="question-box">
+                    <h2>Will you be my Valentine?</h2>
+                </div>
+
+                <div class="buttons">
+                    <button id="yesBtn" class="btn btn-yes">Yes, obviously! 💖</button>
+                    <button id="noBtn" class="btn btn-no">No</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="successOverlay" class="success-overlay hidden">
+        <div class="clay-card success-card">
+            <h1>Yay! 🥰</h1>
+            <p>Best outcome ever!</p>
+            <div class="heart-rain"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
